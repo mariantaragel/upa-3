@@ -1,0 +1,51 @@
+CPU,GPU,RAM_cat,ssd_gb_cat,weight_cat,price_cat
+10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520) ,Xclipse 940,low,mid,mid,mid
+Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520) ,Adreno 750,high,high,mid,mid
+7-core (2x4.47 GHz Oryon V2 Phoenix L + 5x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,mid,low,mid
+Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,high,mid,mid
+10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520) ,Xclipse 940,low,low,mid,mid
+Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,high,mid,high
+10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520) ,Xclipse 940,low,mid,mid,mid
+Octa-core (1x3.4 GHz Cortex-X4 & 3x2.85 GHz Cortex-X4 & 4x2.0 GHz Cortex-A720) ,Immortalis-G720 MC12,mid,mid,mid,mid
+10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520) ,Xclipse 940,low,mid,mid,mid
+Octa-core (1x3.0 GHz Cortex-X4 & 4x2.8 GHz Cortex-A720 & 3x2.0 GHz Cortex-A520) ,Adreno 735,mid,high,mid,mid
+Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520) ,Adreno 750,mid,high,high,high
+Nona-core (1x3.0 GHz Cortex-X3 & 4x2.45 GHz Cortex-A715 & 4x2.15 GHz Cortex-A510) ,Immortalis-G715s MC10,mid,low,mid,mid
+Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,high,mid,high
+Octa-core (1x3.25 GHz Cortex-A725 & 3x3.0 GHz Cortex-A725 & 4x2.1 GHz Cortex-A725) ,Mali-G720 MC7,mid,mid,mid,mid
+Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Unknown,high,mid,mid,high
+Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,high,mid,high
+10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520) ,Xclipse 940,low,low,low,mid
+Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.92 GHz Cortex-A520) ,Mali-G715 MC7,mid,low,mid,mid
+Octa-core (1x2.9 GHz & 3x2.6 GHz & 4x1.9 GHz) ,Xclipse 540,low,mid,mid,low
+Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.92 GHz Cortex-A520) ,Mali-G715 MC7,mid,mid,mid,mid
+10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520) ,Xclipse 940,low,mid,mid,mid
+Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520) ,Adreno 750,mid,high,high,high
+Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,high,mid,high
+Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830 (1200 MHz),mid,mid,mid,high
+Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,mid,mid,high
+Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520) ,Adreno 750,mid,mid,mid,mid
+Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520) ,Adreno 750,high,high,mid,mid
+Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,high,low,mid
+Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,mid,mid,high
+10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520) ,Xclipse 940,low,mid,mid,mid
+Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.92 GHz Cortex-A520) ,Mali-G715 MC7,high,low,high,high
+Octa-core (1x3.35 GHz Cortex-A715 & 3x3.20 GHz Cortex-A715 & 4x2.20 GHz Cortex-A510) ,Mali G615-MC6,mid,mid,mid,low
+Octa-core (1x3.3 GHz Cortex-X4 & 3x3.2 GHz Cortex-A720 & 2x3.0 GHz Cortex-A720 & 2x2.3 GHz Cortex-A520) ,Adreno 750,mid,high,mid,mid
+Octa-core (1x3.0 GHz Cortex-X4 & 4x2.8 GHz Cortex-A720 & 3x2.0 GHz Cortex-A520) ,Adreno 735,mid,high,mid,mid
+Octa-core (1x3.4 GHz Cortex-X4 & 3x2.85 GHz Cortex-X4 & 4x2.0 GHz Cortex-A720) ,Immortalis-G720 MC12,mid,high,mid,mid
+Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.9 GHz Cortex-A520) ,Mali-G715 MP7,low,low,mid,mid
+10-core (1x3.11 GHz + 2x2.90 GHz + 3x2.59 GHz + 4x1.96 GHz) ,Xclipse 940,low,low,mid,mid
+Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) ,Adreno 825,mid,mid,mid,mid
+Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,high,high,mid,high
+Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,high,mid,high
+Octa-core (1x3.35 GHz Cortex-A715 & 3x3.20 GHz Cortex-A715 & 4x2.20 GHz Cortex-A510) ,Mali G615-MC6,mid,high,mid,mid
+Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,mid,mid,mid
+Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.9 GHz Cortex-A520) ,Mali-G715 MP7,low,low,mid,mid
+Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.92 GHz Cortex-A520) ,Mali-G715 MC7,high,mid,high,high
+Octa-core (2x4.32 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,high,mid,mid
+8-core (1x3.39GHz Cortex-X4 & 3x3.1GHz Cortex-A720 & 2x2.9GHz Cortex-A720 & 2x2.2GHz Cortex-A520) ,Adreno 750 (1 GHz),mid,mid,high,high
+Octa-core (1x3.35 GHz Cortex-A715 & 3x3.20 GHz Cortex-A715 & 4x2.20 GHz Cortex-A510) ,Mali G615-MC6,mid,high,mid,mid
+Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Adreno 830,mid,low,low,mid
+Octa-core (1x3.1 GHz Cortex-X4 & 3x2.6 GHz Cortex-A720 & 4x1.92 GHz Cortex-A520) ,Mali-G715 MC7,high,high,high,high
+Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M) ,Unknown,mid,low,mid,mid
